@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b2d">
+<title>فرم نیازسنجی وب‌سایت | زیوان</title>
+<style>
+:root{--navy:#101b2d;--navy2:#1b2b45;--gold:#c8a96b;--bg:#f4f6fa;--ink:#172338;--muted:#66748a;--line:#e2e7ef;--white:#fff;--green:#167b58}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.9}
+.hero{background:linear-gradient(130deg,var(--navy),#263b5b);color:white;padding:42px 20px 34px;border-bottom:4px solid var(--gold)}
+.wrap{max-width:980px;margin:auto;padding:0 18px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}.logo{width:48px;height:48px;border:1px solid #ffffff66;border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:23px;font-weight:bold}.brand small{display:block;color:#c6d0df;font-size:12px}.hero h1{font-size:clamp(23px,4vw,34px);margin:8px 0}.hero p{color:#d5deeb;max-width:760px;margin:8px 0 0}.hero-note{margin-top:20px;padding:12px 15px;border:1px solid #ffffff30;border-radius:12px;background:#ffffff0d;font-size:13px;color:#e5ebf4}
+main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}.intro h2{margin:0 0 8px;font-size:19px}.intro p{margin:0;color:var(--muted);font-size:14px}
+.progress-card{position:sticky;top:8px;z-index:5;background:#ffffffed;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:18px 0;box-shadow:0 5px 20px #1723380a}.progress-top{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:bold}.bar{height:8px;background:#e9edf3;border-radius:99px;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
+.section{background:white;border:1px solid var(--line);border-radius:16px;margin:16px 0;overflow:hidden}.section-head{padding:17px 20px;background:#fbfcfe;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}.num{width:32px;height:32px;border-radius:10px;background:#f3ead9;color:#80622c;display:grid;place-items:center;font-weight:bold;flex:none}.section-head h2{font-size:17px;margin:0}.section-body{padding:18px 20px}.hint{font-size:13px;color:var(--muted);margin:0 0 14px}.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.check{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:white;font-size:13px;cursor:pointer}.check:hover{border-color:#c8a96b}.check input{width:17px;height:17px;margin:4px 0 0;accent-color:#9c7a3d;flex:none}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label,.field-label{font-size:13px;font-weight:bold}.required{color:#b63b3b}input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;border:1px solid #d9e0e9;border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink);font:inherit;font-size:13px;outline:none}textarea{min-height:90px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:#b6965a;box-shadow:0 0 0 3px #c8a96b22}.options{display:flex;flex-wrap:wrap;gap:9px}.option{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:13px;cursor:pointer}.option input{accent-color:#9c7a3d}.subhead{font-size:14px;margin:18px 0 9px;color:#34445c}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:11px;padding:12px 19px;font:inherit;font-size:14px;font-weight:bold;cursor:pointer}.primary{background:var(--navy);color:white}.primary:hover{background:#263b5b}.secondary{background:#e9edf3;color:#34445c}.footnote{font-size:12px;color:var(--muted);margin-top:14px}.status{display:none;margin-top:15px;padding:12px;border-radius:10px;font-size:13px}.status.error{display:block;background:#fff1f0;color:#9e3029}.status.info{display:block;background:#edf7f2;color:#176b4d}.footer{text-align:center;color:#7a8799;font-size:12px;padding:20px}.asterisk{color:#b63b3b}
+@media(max-width:650px){.checks,.field-grid{grid-template-columns:1fr}.section-head{padding:14px}.section-body{padding:15px}.hero{padding-top:30px}.progress-card{top:4px}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="wrap">
+  <div class="brand"><div class="logo">ز</div><div><strong>زیوان</strong><small>فرم نیازسنجی و جمع‌آوری اطلاعات پروژه وب‌سایت</small></div></div>
+  <h1>برای شروع همکاری، چند مورد را با هم مشخص کنیم</h1>
+  <p>این فرم برای شناخت بهتر کسب‌وکار، تعیین امکانات موردنیاز وب‌سایت و جمع‌آوری اطلاعات اولیه تهیه شده است. لطفاً مواردی را که آماده دارید علامت بزنید و به پرسش‌ها پاسخ دهید.</p>
+  <div class="hero-note">تکمیل این فرم به معنی تعهد به اجرای تمام امکانات نیست؛ پاسخ‌ها مبنای بررسی، اولویت‌بندی و تهیه پیشنهاد نهایی پروژه خواهند بود.</div>
+ </div>
+</header>
+<main class="wrap">
+ <div class="intro">
+  <h2>راهنمای تکمیل فرم</h2>
+  <p>می‌توانید فرم را مرحله‌به‌مرحله تکمیل کنید. پاسخ‌ها در همین مرورگر ذخیره می‌شوند تا در صورت بستن صفحه، با بازگشت به همین دستگاه و مرورگر ادامه دهید. در پایان روی «ارسال پاسخ‌ها» بزنید.</p>
+ </div>
+ <div class="progress-card"><div class="progress-top"><span>میزان تکمیل فرم</span><span id="progressText">۰٪</span></div><div class="bar"><span id="progressBar"></span></div></div>
+
+ <form id="clientForm" action="https://formsubmit.co/alidhqn.work@gmail.com" method="POST">
+  <input type="hidden" name="_subject" value="پاسخ فرم نیازسنجی وب‌سایت از طرف کارفرما | زیوان">
+  <input type="hidden" name="_template" value="table">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_next" value="">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <input type="hidden" name="چک‌لیست‌های تکمیل‌شده" id="checkSummary">
+  <section class="section">
+   <div class="section-head"><span class="num">۱</span><h2>اطلاعات تماس و مجموعه</h2></div>
+   <div class="section-body">
+    <p class="hint">اطلاعات زیر برای پیگیری پاسخ‌ها و شناخت نوع مشتریان کسب‌وکار استفاده می‌شود.</p>
+    <div class="field-grid">
+     <div class="field"><label>نام و نام خانوادگی <span class="required">*</span></label><input name="نام و نام خانوادگی" type="text" required></div>
+     <div class="field"><label>نام شرکت / مجموعه</label><input name="نام شرکت" type="text"></div>
+     <div class="field"><label>سمت شما در مجموعه</label><input name="سمت" type="text" placeholder="مثلاً مدیرعامل، مدیر فروش، مسئول خرید"></div>
+     <div class="field"><label>شماره تماس <span class="required">*</span></label><input name="شماره تماس" type="tel" required></div>
+     <div class="field"><label>ایمیل</label><input name="ایمیل" type="email"></div>
+     <div class="field"><label>شهر محل فعالیت</label><input name="شهر" type="text"></div>
+     <div class="field full"><label>وب‌سایت یا شبکه اجتماعی (در صورت وجود)</label><input name="وب‌سایت یا شبکه اجتماعی" type="url" placeholder="https://"></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۲</span><h2>شناخت کسب‌وکار و مشتریان</h2></div>
+   <div class="section-body">
+    <div class="field-grid">
+     <div class="field full"><label>زمینه اصلی فعالیت مجموعه چیست؟</label><textarea name="زمینه فعالیت" placeholder="محصولات و خدمات اصلی، حوزه تخصصی و صنایع مرتبط را توضیح دهید."></textarea></div>
+     <div class="field"><span class="field-label">مشتریان اصلی شما چه کسانی هستند؟</span><div class="options">
+      <label class="option"><input type="checkbox" name="مشتریان هدف[]" value="اشخاص"> اشخاص</label><label class="option"><input type="checkbox" name="مشتریان هدف[]" value="فروشگاه‌ها و همکاران"> فروشگاه‌ها و همکاران</label><label class="option"><input type="checkbox" name="مشتریان هدف[]" value="کارخانه‌ها"> کارخانه‌ها</label><label class="option"><input type="checkbox" name="مشتریان هدف[]" value="سازمان‌ها"> سازمان‌ها</label><label class="option"><input type="checkbox" name="مشتریان هدف[]" value="مدیران و کارشناسان خرید"> مدیران و کارشناسان خرید</label>
+     </div></div>
+     <div class="field"><span class="field-label">محدوده جغرافیایی فروش</span><div class="options">
+      <label class="option"><input type="radio" name="محدوده فروش" value="محلی"> شهر یا استان</label><label class="option"><input type="radio" name="محدوده فروش" value="سراسری"> سراسر ایران</label><label class="option"><input type="radio" name="محدوده فروش" value="صادراتی"> صادراتی / بین‌المللی</label>
+     </div></div>
+     <div class="field"><span class="field-label">نوع فروش غالب</span><div class="options">
+      <label class="option"><input type="radio" name="نوع فروش" value="عمده"> عمده</label><label class="option"><input type="radio" name="نوع فروش" value="خرده"> خرده</label><label class="option"><input type="radio" name="نوع فروش" value="هر دو"> هر دو</label>
+     </div></div>
+     <div class="field"><span class="field-label">مشتریان معمولاً چطور محصول را پیدا یا درخواست می‌کنند؟</span><div class="options">
+      <label class="option"><input type="checkbox" name="روش فعلی جذب مشتری[]" value="تماس تلفنی"> تماس تلفنی</label><label class="option"><input type="checkbox" name="روش فعلی جذب مشتری[]" value="واتساپ"> واتساپ</label><label class="option"><input type="checkbox" name="روش فعلی جذب مشتری[]" value="مراجعه حضوری"> مراجعه حضوری</label><label class="option"><input type="checkbox" name="روش فعلی جذب مشتری[]" value="معرفی و آشنایان"> معرفی و آشنایان</label><label class="option"><input type="checkbox" name="روش فعلی جذب مشتری[]" value="جستجوی گوگل"> جستجوی گوگل</label>
+     </div></div>
+     <div class="field full"><label>مشتری‌ها معمولاً با چه اطلاعاتی محصول را درخواست می‌کنند؟</label><textarea name="نحوه شناسایی محصول" placeholder="مثلاً شماره فنی، کد محصول، نام برند، عکس قطعه یا مشخصات فنی"></textarea></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۳</span><h2>محصولات، برندها و کاتالوگ</h2></div>
+   <div class="section-body">
+    <p class="hint">در حال حاضر تمرکز سایت بر معرفی محصولات و امکان استعلام قیمت است؛ قیمت و موجودی عمومی نمایش داده نمی‌شود.</p>
+    <div class="field-grid">
+     <div class="field full"><label>چه گروه‌هایی از کالاها باید در سایت معرفی شوند؟</label><textarea name="گروه‌های کالایی" placeholder="مثلاً انواع بلبرینگ، رولبرینگ، یاتاقان، تسمه، کاسه‌نمد و سایر قطعات صنعتی"></textarea></div>
+     <div class="field"><span class="field-label">منشأ کالاها</span><div class="options">
+      <label class="option"><input type="checkbox" name="منشأ کالا[]" value="وارداتی"> وارداتی</label><label class="option"><input type="checkbox" name="منشأ کالا[]" value="تولید داخل"> تولید داخل</label><label class="option"><input type="checkbox" name="منشأ کالا[]" value="هر دو"> هر دو</label>
+     </div></div>
+     <div class="field"><label>تعداد تقریبی محصولات قابل معرفی</label><select name="تعداد تقریبی محصولات"><option value="">انتخاب کنید</option><option>کمتر از ۱۰۰</option><option>۱۰۰ تا ۵۰۰</option><option>۵۰۰ تا ۲۰۰۰</option><option>بیش از ۲۰۰۰</option><option>مشخص نیست / بسیار متغیر</option></select></div>
+     <div class="field full"><span class="field-label">کاتالوگ سایت چه محصولاتی را نمایش دهد؟ <span class="required">*</span></span><div class="options">
+      <label class="option"><input type="radio" name="دامنه کاتالوگ" value="فقط کالاهای تأییدشده و قابل تأمین" required> فقط کالاهایی که مجموعه تأیید کرده و امکان تأمین آن‌ها را دارد</label>
+      <label class="option"><input type="radio" name="دامنه کاتالوگ" value="کاتالوگ گسترده برندها و خانواده‌های کالایی بازار"> کاتالوگ گسترده برندها و خانواده‌های کالایی قابل تأمین در بازار</label>
+      <label class="option"><input type="radio" name="دامنه کاتالوگ" value="ترکیبی"> ترکیبی از این دو (با مشخص کردن کالاهای قابل تأمین)</label>
+     </div></div>
+     <div class="field full"><label>نام برندهای مهمی که باید در سایت معرفی شوند</label><textarea name="برندهای مهم" placeholder="نام برندها را بنویسید؛ در صورت امکان کشور سازنده را هم ذکر کنید."></textarea></div>
+     <div class="field full"><label>چه مشخصات فنی برای محصولات اهمیت دارد؟</label><textarea name="مشخصات فنی مهم" placeholder="مثلاً ابعاد، آلیاژ، سرعت، ظرفیت بار، گشتاور، نوع آب‌بندی و..."></textarea></div>
+     <div class="field full"><label>آیا یک محصول ممکن است چند کد فنی یا کد معادل داشته باشد؟</label><div class="options">
+      <label class="option"><input type="radio" name="کدهای معادل" value="بله"> بله</label><label class="option"><input type="radio" name="کدهای معادل" value="خیر"> خیر</label><label class="option"><input type="radio" name="کدهای معادل" value="باید بررسی شود"> باید بررسی شود</label>
+     </div></div>
+     <div class="field full"><label>توضیحات تکمیلی درباره محصولات و برندها</label><textarea name="توضیحات محصولات"></textarea></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۴</span><h2>نحوه استعلام قیمت و فروش</h2></div>
+   <div class="section-body">
+    <p class="hint">پیشنهاد اولیه این است که همه بتوانند کاتالوگ را ببینند، اما ثبت درخواست استعلام فقط پس از ثبت‌نام و تکمیل اطلاعات مشتری امکان‌پذیر باشد.</p>
+    <div class="field-grid">
+     <div class="field full"><span class="field-label">چه کسانی بتوانند استعلام ثبت کنند؟</span><div class="options">
+      <label class="option"><input type="radio" name="شرایط ثبت استعلام" value="فقط کاربران ثبت‌نام‌شده با اطلاعات تکمیل‌شده" checked> فقط کاربران ثبت‌نام‌شده با اطلاعات تکمیل‌شده</label>
+      <label class="option"><input type="radio" name="شرایط ثبت استعلام" value="پس از تأیید مدیر"> پس از تأیید مدیر مجموعه</label>
+      <label class="option"><input type="radio" name="شرایط ثبت استعلام" value="سایر"> شرایط دیگر (در توضیحات بنویسید)</label>
+     </div></div>
+     <div class="field full"><label>برای شناسایی و تأیید مشتری چه اطلاعاتی لازم است؟</label><div class="options">
+      <label class="option"><input type="checkbox" name="اطلاعات احراز مشتری[]" value="شماره موبایل و کد تأیید"> شماره موبایل و کد تأیید</label><label class="option"><input type="checkbox" name="اطلاعات احراز مشتری[]" value="نام و نام خانوادگی"> نام و نام خانوادگی</label><label class="option"><input type="checkbox" name="اطلاعات احراز مشتری[]" value="نام شرکت و سمت"> نام شرکت و سمت</label><label class="option"><input type="checkbox" name="اطلاعات احراز مشتری[]" value="شهر و حوزه فعالیت"> شهر و حوزه فعالیت</label><label class="option"><input type="checkbox" name="اطلاعات احراز مشتری[]" value="شناسه یا مدارک شرکت"> شناسه یا مدارک شرکت</label><label class="option"><input type="checkbox" name="اطلاعات احراز مشتری[]" value="تأیید دستی مدیر"> تأیید دستی مدیر</label>
+     </div></div>
+     <div class="field full"><span class="field-label">روش‌های ثبت درخواست موردنیاز</span><div class="options">
+      <label class="option"><input type="checkbox" name="روش ثبت درخواست[]" value="افزودن چند محصول به لیست استعلام"> افزودن چند محصول به لیست استعلام</label><label class="option"><input type="checkbox" name="روش ثبت درخواست[]" value="آپلود فایل اکسل یا PDF"> آپلود فایل اکسل یا PDF</label><label class="option"><input type="checkbox" name="روش ثبت درخواست[]" value="آپلود تصویر لیست کالا"> آپلود تصویر لیست کالا</label><label class="option"><input type="checkbox" name="روش ثبت درخواست[]" value="درخواست کالای خارج از کاتالوگ"> درخواست کالای خارج از کاتالوگ</label><label class="option"><input type="checkbox" name="روش ثبت درخواست[]" value="ثبت تعداد و توضیحات"> ثبت تعداد و توضیحات برای هر قلم</label>
+     </div></div>
+     <div class="field"><span class="field-label">آیا قیمت محصولات در سایت نمایش داده شود؟</span><div class="options">
+      <label class="option"><input type="radio" name="نمایش قیمت" value="خیر؛ فقط استعلام قیمت" checked> خیر؛ فقط استعلام قیمت</label><label class="option"><input type="radio" name="نمایش قیمت" value="برای برخی محصولات"> فقط برای برخی محصولات</label><label class="option"><input type="radio" name="نمایش قیمت" value="بله"> بله</label>
+     </div></div>
+     <div class="field"><span class="field-label">نمایش موجودی انبار در سایت</span><div class="options">
+      <label class="option"><input type="radio" name="نمایش موجودی" value="نمایش داده نشود" checked> نمایش داده نشود</label><label class="option"><input type="radio" name="نمایش موجودی" value="نمایش وضعیت کلی"> فقط وضعیت کلی</label>
+     </div></div>
+     <div class="field full"><span class="field-label">اگر بخشی از اقلام قابل قیمت‌گذاری باشد، چه اتفاقی بیفتد؟</span><div class="options">
+      <label class="option"><input type="radio" name="پیش‌فاکتور بخشی" value="صدور پیش‌فاکتور برای اقلام قیمت‌گذاری‌شده" checked> صدور پیش‌فاکتور برای اقلام قیمت‌گذاری‌شده و مشخص‌کردن بقیه</label><label class="option"><input type="radio" name="پیش‌فاکتور بخشی" value="انتظار تا تکمیل همه اقلام"> انتظار تا قیمت‌گذاری همه اقلام</label>
+     </div></div>
+     <div class="field full"><label>شرایط فعلی فروش، بررسی قیمت و صدور پیش‌فاکتور را توضیح دهید</label><textarea name="فرآیند فعلی فروش" placeholder="مثلاً بررسی از انبار یا بازار، تماس با مشتری، صدور پیش‌فاکتور و..."></textarea></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۵</span><h2>پیش‌فاکتور، پرداخت و ارسال</h2></div>
+   <div class="section-body">
+    <div class="field-grid">
+     <div class="field"><span class="field-label">روش دریافت پیش‌فاکتور</span><div class="options">
+      <label class="option"><input type="checkbox" name="روش دریافت پیش‌فاکتور[]" value="مشاهده در پنل مشتری" checked> مشاهده در پنل مشتری</label><label class="option"><input type="checkbox" name="روش دریافت پیش‌فاکتور[]" value="فایل PDF" checked> فایل PDF</label><label class="option"><input type="checkbox" name="روش دریافت پیش‌فاکتور[]" value="واتساپ"> واتساپ</label><label class="option"><input type="checkbox" name="روش دریافت پیش‌فاکتور[]" value="ایمیل"> ایمیل</label>
+     </div></div>
+     <div class="field"><span class="field-label">نوع مشتریان</span><div class="options">
+      <label class="option"><input type="checkbox" name="نوع مشتری[]" value="حقیقی" checked> اشخاص حقیقی</label><label class="option"><input type="checkbox" name="نوع مشتری[]" value="حقوقی" checked> شرکت‌ها و سازمان‌ها</label>
+     </div></div>
+     <div class="field"><span class="field-label">مالیات در پیش‌فاکتور</span><div class="options">
+      <label class="option"><input type="radio" name="مالیات" value="قابل تنظیم توسط مدیر" checked> قابل تنظیم توسط مدیر</label><label class="option"><input type="radio" name="مالیات" value="همیشه لحاظ شود"> همیشه لحاظ شود</label><label class="option"><input type="radio" name="مالیات" value="لحاظ نشود"> لحاظ نشود</label>
+     </div></div>
+     <div class="field"><span class="field-label">ثبت شرایط ارسال و تحویل</span><div class="options">
+      <label class="option"><input type="radio" name="شرایط تحویل" value="بله" checked> بله؛ هزینه، محل و زمان تحویل ثبت شود</label><label class="option"><input type="radio" name="شرایط تحویل" value="خیر"> خیر</label><label class="option"><input type="radio" name="شرایط تحویل" value="بسته به سفارش"> بسته به سفارش</label>
+     </div></div>
+     <div class="field full"><label>شرایط پرداخت، اعتبار پیش‌فاکتور و شیوه ارسال</label><textarea name="شرایط پرداخت و ارسال" placeholder="مثلاً مدت اعتبار پیش‌فاکتور، نقدی یا اعتباری بودن پرداخت، روش‌های ارسال و..."></textarea></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۶</span><h2>ارتباط با مشتری و مدیریت درخواست‌ها</h2></div>
+   <div class="section-body">
+    <div class="field-grid">
+     <div class="field full"><span class="field-label">راه‌های ارتباطی که در سایت نمایش داده شوند</span><div class="options">
+      <label class="option"><input type="checkbox" name="راه‌های ارتباطی[]" value="تماس تلفنی" checked> تماس تلفنی</label><label class="option"><input type="checkbox" name="راه‌های ارتباطی[]" value="واتساپ" checked> واتساپ</label><label class="option"><input type="checkbox" name="راه‌های ارتباطی[]" value="فرم تماس"> فرم تماس</label><label class="option"><input type="checkbox" name="راه‌های ارتباطی[]" value="ایمیل"> ایمیل</label>
+     </div></div>
+     <div class="field full"><span class="field-label">ارسال خودکار پیام واتساپ پس از ثبت یا تغییر وضعیت درخواست مدنظر است؟</span><div class="options">
+      <label class="option"><input type="radio" name="اتوماسیون واتساپ" value="بله، ارسال خودکار مدنظر است"> بله، ارسال خودکار مدنظر است</label><label class="option"><input type="radio" name="اتوماسیون واتساپ" value="خیر، لینک یا پیام آماده کافی است"> خیر، لینک یا پیام آماده کافی است</label><label class="option"><input type="radio" name="اتوماسیون واتساپ" value="فعلاً تصمیم نداریم"> فعلاً تصمیم نداریم</label>
+     </div><p class="hint">ارسال خودکار ممکن است به سرویس تجاری واتساپ و هزینه جداگانه نیاز داشته باشد و پیش از اجرا بررسی می‌شود.</p></div>
+     <div class="field full"><span class="field-label">آیا سابقه مشتریان و درخواست‌های قبلی در پنل مدیریت نگهداری شود؟</span><div class="options">
+      <label class="option"><input type="radio" name="بانک اطلاعات مشتریان" value="بله" checked> بله</label><label class="option"><input type="radio" name="بانک اطلاعات مشتریان" value="خیر"> خیر</label>
+     </div></div>
+     <div class="field full"><label>چه افرادی از مجموعه با پنل مدیریت کار خواهند کرد؟</label><div class="options">
+      <label class="option"><input type="radio" name="مدیران سایت" value="فقط مالک یا مدیر مجموعه" checked> فعلاً فقط مالک یا مدیر مجموعه</label><label class="option"><input type="radio" name="مدیران سایت" value="چند کاربر از واحدهای مختلف"> چند کاربر از واحدهای مختلف</label><label class="option"><input type="radio" name="مدیران سایت" value="مشخص نیست"> هنوز مشخص نیست</label>
+     </div></div>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۷</span><h2>امکانات و صفحات پیشنهادی سایت</h2></div>
+   <div class="section-body">
+    <p class="hint">موارد زیر پیشنهادهای اولیه هستند. هر موردی را که برای مجموعه مفید یا ضروری می‌دانید تیک بزنید.</p>
+    <h3 class="subhead">صفحات معرفی و شرکتی</h3><div class="checks">
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="صفحه اصلی با معرفی شرکت و جستجوی محصول" checked> صفحه اصلی با معرفی شرکت و جستجوی محصول</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="درباره ما و سوابق مجموعه" checked> درباره ما و سوابق مجموعه</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="تماس با ما و نقشه" checked> تماس با ما و نقشه</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="صفحه معرفی برندها" checked> صفحه معرفی برندها</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="صفحه اختصاصی هر برند"> صفحه اختصاصی هر برند</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="صفحه خدمات و توانمندی‌های تأمین"> صفحه خدمات و توانمندی‌های تأمین</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مقالات و دانش فنی"> مقالات و دانش فنی</label>
+    </div>
+    <h3 class="subhead">کاتالوگ و جستجوی محصولات</h3><div class="checks">
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="جستجو بر اساس کد فنی و نام محصول" checked> جستجو بر اساس کد فنی و نام محصول</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="جستجو و فیلتر بر اساس برند و مشخصات" checked> جستجو و فیلتر بر اساس برند و مشخصات</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="صفحه جزئیات کامل محصول" checked> صفحه جزئیات کامل محصول</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="نمایش کدهای معادل و محصولات جایگزین"> نمایش کدهای معادل و محصولات جایگزین</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="دانلود کاتالوگ و فایل فنی محصول"> دانلود کاتالوگ و فایل فنی محصول</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مقایسه مشخصات چند محصول"> مقایسه مشخصات چند محصول</label>
+    </div>
+    <h3 class="subhead">استعلام و پنل مشتری</h3><div class="checks">
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="لیست استعلام چندمحصولی" checked> لیست استعلام چندمحصولی</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="ثبت‌نام و تکمیل پروفایل پیش از استعلام" checked> ثبت‌نام و تکمیل پروفایل پیش از استعلام</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="آپلود فایل لیست خرید"> آپلود فایل لیست خرید</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="پیگیری وضعیت استعلام در پنل مشتری" checked> پیگیری وضعیت استعلام در پنل مشتری</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مشاهده و دانلود پیش‌فاکتور" checked> مشاهده و دانلود پیش‌فاکتور</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="درخواست مجدد از سفارش یا استعلام قبلی"> درخواست مجدد از سفارش یا استعلام قبلی</label>
+    </div>
+    <h3 class="subhead">پنل مدیریت</h3><div class="checks">
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مدیریت محصولات و مشخصات فنی" checked> مدیریت محصولات و مشخصات فنی</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="ورود و خروجی اکسل محصولات" checked> ورود و خروجی اکسل محصولات</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مدیریت برندها و دسته‌بندی‌ها" checked> مدیریت برندها و دسته‌بندی‌ها</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مدیریت مشتریان و سوابق ارتباط" checked> مدیریت مشتریان و سوابق ارتباط</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مدیریت استعلام‌ها و صدور پیش‌فاکتور" checked> مدیریت استعلام‌ها و صدور پیش‌فاکتور</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="ثبت دستی درخواست‌های تلفنی و واتساپی"> ثبت دستی درخواست‌های تلفنی و واتساپی</label>
+     <label class="check"><input type="checkbox" name="امکانات پیشنهادی[]" value="مدیریت صفحات و مقالات"> مدیریت صفحات و مقالات</label>
+    </div>
+    <div class="field full" style="margin-top:18px"><label>امکانات دیگری که مدنظر دارید</label><textarea name="امکانات دیگر" placeholder="هر ویژگی یا صفحه‌ای که در فهرست بالا نیست بنویسید."></textarea></div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۸</span><h2>اطلاعات و فایل‌هایی که مجموعه باید آماده کند</h2></div>
+   <div class="section-body">
+    <p class="hint">مواردی را که در حال حاضر آماده دارید تیک بزنید. لازم نیست همه موارد همین حالا آماده باشند.</p>
+    <div class="checks">
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="لوگو باکیفیت"> لوگوی باکیفیت مجموعه</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="معرفی و تاریخچه شرکت"> متن معرفی و تاریخچه شرکت</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="آدرس و اطلاعات تماس"> آدرس، تلفن و اطلاعات تماس</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="تصاویر محل کار و انبار"> تصاویر محل کار، انبار یا مجموعه</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="فهرست محصولات اکسل"> فهرست محصولات در اکسل</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="کدهای فنی و معادل‌ها"> کدهای فنی و کدهای معادل محصولات</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="مشخصات فنی محصولات"> مشخصات فنی محصولات</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="تصاویر محصولات"> تصاویر محصولات</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="فهرست برندها و لوگوها"> فهرست برندها و لوگوهای برندها</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="کاتالوگ و دیتاشیت PDF"> کاتالوگ و دیتاشیت PDF</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="نمونه پیش‌فاکتور فعلی"> نمونه پیش‌فاکتور فعلی</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="شرایط پرداخت و ارسال"> شرایط پرداخت و ارسال</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="مجوزها و گواهی‌ها"> مجوزها و گواهی‌ها</label>
+     <label class="check"><input type="checkbox" name="موارد آماده[]" value="سوابق همکاری قابل انتشار"> سوابق همکاری یا مشتریان قابل معرفی</label>
+    </div>
+   </div>
+  </section>
+
+  <section class="section">
+   <div class="section-head"><span class="num">۹</span><h2>تصمیمات تکمیلی و توضیحات نهایی</h2></div>
+   <div class="section-body">
+    <div class="field-grid">
+     <div class="field full"><label>آیا در آینده نیاز به اتصال سایت به نرم‌افزار حسابداری یا سیستم داخلی دارید؟</label><div class="options">
+      <label class="option"><input type="radio" name="اتصال حسابداری" value="فعلاً خیر؛ در آینده بررسی شود" checked> فعلاً خیر؛ در آینده بررسی شود</label><label class="option"><input type="radio" name="اتصال حسابداری" value="بله، در فاز اول"> بله، در فاز اول</label><label class="option"><input type="radio" name="اتصال حسابداری" value="خیر"> خیر</label>
+     </div></div>
+     <div class="field full"><label>آیا حساب یا پروفایل سازمانی با چند رابط (مثلاً خرید، فنی و مالی) نیاز دارید؟</label><div class="options">
+      <label class="option"><input type="radio" name="چند رابط سازمانی" value="بله"> بله</label><label class="option"><input type="radio" name="چند رابط سازمانی" value="خیر"> خیر</label><label class="option"><input type="radio" name="چند رابط سازمانی" value="در آینده"> در آینده</label>
+     </div></div>
+     <div class="field full"><label>سه اولویت اصلی شما برای وب‌سایت چیست؟</label><textarea name="سه اولویت اصلی" placeholder="مثلاً پیدا کردن سریع کالا با کد فنی، افزایش مشتریان صنعتی، مدیریت استعلام‌ها..."></textarea></div>
+     <div class="field full"><label>چه سایت‌هایی را از نظر ظاهر یا امکانات می‌پسندید؟ (در صورت وجود لینک)</label><textarea name="نمونه سایت‌های مورد علاقه"></textarea></div>
+     <div class="field full"><label>هر نکته، محدودیت یا انتظار دیگری دارید اینجا بنویسید</label><textarea name="توضیحات نهایی"></textarea></div>
+    </div>
+   </div>
+  </section>
+
+  <div class="intro">
+   <h2>بازبینی و ارسال</h2>
+   <p>لطفاً اطلاعات را مرور کنید. پس از ارسال، پاسخ‌ها برای تیم زیوان ایمیل می‌شود. در صورت نیاز برای تکمیل جزئیات با شما تماس گرفته خواهد شد.</p>
+   <div class="actions"><button class="btn primary" type="submit">ارسال پاسخ‌ها</button><button class="btn secondary" type="button" id="clearBtn">پاک کردن پاسخ‌های ذخیره‌شده</button></div>
+   <div id="status" class="status" role="status"></div>
+   <p class="footnote">با ارسال این فرم، موافقت می‌کنید اطلاعات واردشده صرفاً برای بررسی و پیگیری همین پروژه استفاده شود.</p>
+  </div>
+ </form>
+</main>
+<footer class="footer">زیوان · فرم نیازسنجی وب‌سایت و جمع‌آوری اطلاعات اولیه پروژه</footer>
+<script>
+(function(){
+ const form=document.getElementById('clientForm');
+ const fields=[...form.querySelectorAll('input:not([type=hidden]):not([name="_honey"]),select,textarea')];
+ const key='zivan_project_brief_v1';
+ const status=document.getElementById('status');
+ function save(){const data={};fields.forEach((el,i)=>{if(!el.name)return;if(el.type==='checkbox'||el.type==='radio'){data[i]=el.checked}else{data[i]=el.value}});try{localStorage.setItem(key,JSON.stringify(data))}catch(e){} updateProgress()}
+ function restore(){try{const data=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach((el,i)=>{if(data[i]===undefined)return;if(el.type==='checkbox'||el.type==='radio')el.checked=data[i];else el.value=data[i]})}catch(e){} updateProgress()}
+ function updateProgress(){const relevant=fields.filter(el=>el.type!=='checkbox'&&el.type!=='radio');const filled=relevant.filter(el=>String(el.value||'').trim()).length;const checked=[...form.querySelectorAll('input[type=checkbox]:checked,input[type=radio]:checked')].length;const total=relevant.length+form.querySelectorAll('input[type=checkbox],input[type=radio]').length;const pct=Math.round((filled+checked)/Math.max(total,1)*100);document.getElementById('progressText').textContent=pct+'٪';document.getElementById('progressBar').style.width=pct+'%'}
+ fields.forEach(el=>{el.addEventListener('input',save);el.addEventListener('change',save)});
+ restore();
+ document.getElementById('clearBtn').addEventListener('click',()=>{if(confirm('همه پاسخ‌های ذخیره‌شده در این مرورگر پاک شوند؟')){form.reset();localStorage.removeItem(key);updateProgress();status.className='status info';status.textContent='پاسخ‌های ذخیره‌شده پاک شدند.'}});
+ form.addEventListener('submit',e=>{
+  if(!form.reportValidity()){e.preventDefault();return}
+  const checked=[...form.querySelectorAll('input[type=checkbox]:checked')].map(x=>x.value);
+  document.getElementById('checkSummary').value=checked.join('، ');
+  status.className='status info';status.textContent='در حال آماده‌سازی برای ارسال…';
+  localStorage.removeItem(key);
+ });
+})();
+</script>
+</body>
+</html>
