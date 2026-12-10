@@ -5,15 +5,140 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101b2d">
 <title>فرم نیازسنجی وب‌سایت | زیوان</title>
+<!-- فونت وزیرمتن -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet">
 <style>
-:root{--navy:#101b2d;--navy2:#1b2b45;--gold:#c8a96b;--bg:#f4f6fa;--ink:#172338;--muted:#66748a;--line:#e2e7ef;--white:#fff;--green:#167b58}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,"Segoe UI",sans-serif;line-height:1.9}
-.hero{background:linear-gradient(130deg,var(--navy),#263b5b);color:white;padding:42px 20px 34px;border-bottom:4px solid var(--gold)}
-.wrap{max-width:980px;margin:auto;padding:0 18px}.brand{display:flex;align-items:center;gap:12px;margin-bottom:18px}.logo{width:48px;height:48px;border:1px solid #ffffff66;border-radius:14px;display:grid;place-items:center;color:var(--gold);font-size:23px;font-weight:bold}.brand small{display:block;color:#c6d0df;font-size:12px}.hero h1{font-size:clamp(23px,4vw,34px);margin:8px 0}.hero p{color:#d5deeb;max-width:760px;margin:8px 0 0}.hero-note{margin-top:20px;padding:12px 15px;border:1px solid #ffffff30;border-radius:12px;background:#ffffff0d;font-size:13px;color:#e5ebf4}
-main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px}.intro h2{margin:0 0 8px;font-size:19px}.intro p{margin:0;color:var(--muted);font-size:14px}
-.progress-card{position:sticky;top:8px;z-index:5;background:#ffffffed;backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:18px 0;box-shadow:0 5px 20px #1723380a}.progress-top{display:flex;justify-content:space-between;gap:12px;font-size:13px;font-weight:bold}.bar{height:8px;background:#e9edf3;border-radius:99px;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;width:0;background:var(--gold);transition:width .2s}
-.section{background:white;border:1px solid var(--line);border-radius:16px;margin:16px 0;overflow:hidden}.section-head{padding:17px 20px;background:#fbfcfe;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}.num{width:32px;height:32px;border-radius:10px;background:#f3ead9;color:#80622c;display:grid;place-items:center;font-weight:bold;flex:none}.section-head h2{font-size:17px;margin:0}.section-body{padding:18px 20px}.hint{font-size:13px;color:var(--muted);margin:0 0 14px}.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.check{display:flex;align-items:flex-start;gap:10px;padding:11px 12px;border:1px solid var(--line);border-radius:11px;background:white;font-size:13px;cursor:pointer}.check:hover{border-color:#c8a96b}.check input{width:17px;height:17px;margin:4px 0 0;accent-color:#9c7a3d;flex:none}.field-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}label,.field-label{font-size:13px;font-weight:bold}.required{color:#b63b3b}input[type=text],input[type=email],input[type=tel],input[type=url],select,textarea{width:100%;border:1px solid #d9e0e9;border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink);font:inherit;font-size:13px;outline:none}textarea{min-height:90px;resize:vertical}input:focus,select:focus,textarea:focus{border-color:#b6965a;box-shadow:0 0 0 3px #c8a96b22}.options{display:flex;flex-wrap:wrap;gap:9px}.option{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:13px;cursor:pointer}.option input{accent-color:#9c7a3d}.subhead{font-size:14px;margin:18px 0 9px;color:#34445c}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:11px;padding:12px 19px;font:inherit;font-size:14px;font-weight:bold;cursor:pointer}.primary{background:var(--navy);color:white}.primary:hover{background:#263b5b}.secondary{background:#e9edf3;color:#34445c}.footnote{font-size:12px;color:var(--muted);margin-top:14px}.status{display:none;margin-top:15px;padding:12px;border-radius:10px;font-size:13px}.status.error{display:block;background:#fff1f0;color:#9e3029}.status.info{display:block;background:#edf7f2;color:#176b4d}.footer{text-align:center;color:#7a8799;font-size:12px;padding:20px}.asterisk{color:#b63b3b}
-@media(max-width:650px){.checks,.field-grid{grid-template-columns:1fr}.section-head{padding:14px}.section-body{padding:15px}.hero{padding-top:30px}.progress-card{top:4px}}
+:root{
+  --navy:#101b2d; --navy2:#1b2b45; --gold:#c8a96b; --bg:#f4f6fa;
+  --ink:#172338; --muted:#66748a; --line:#e2e7ef; --white:#fff;
+  --green:#167b58; --radius:14px;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:'Vazirmatn', Tahoma, "Segoe UI", sans-serif;
+  font-size:16px; /* حداقل ۱۶px برای جلوگیری از زوم iOS */
+  line-height:1.9;
+}
+/* هدر */
+.hero{
+  background:linear-gradient(130deg,var(--navy),#263b5b);
+  color:white; padding:42px 20px 34px; border-bottom:4px solid var(--gold);
+}
+.wrap{max-width:980px; margin:auto; padding:0 18px}
+.brand{display:flex; align-items:center; gap:12px; margin-bottom:18px}
+.logo{
+  width:48px; height:48px; border:1px solid #ffffff66; border-radius:var(--radius);
+  display:grid; place-items:center; color:var(--gold); font-size:23px; font-weight:bold;
+}
+.brand small{display:block; color:#c6d0df; font-size:13px}
+.hero h1{font-size:clamp(24px, 4vw, 34px); margin:8px 0}
+.hero p{color:#d5deeb; max-width:760px; margin:8px 0 0}
+.hero-note{
+  margin-top:20px; padding:12px 15px; border:1px solid #ffffff30;
+  border-radius:var(--radius); background:#ffffff0d; font-size:14px; color:#e5ebf4;
+}
+/* بدنه اصلی */
+main{padding:26px 0 60px}
+.intro{
+  background:white; border:1px solid var(--line); border-radius:var(--radius);
+  padding:20px; margin-bottom:18px;
+}
+.intro h2{margin:0 0 8px; font-size:19px}
+.intro p{margin:0; color:var(--muted); font-size:14px}
+/* نوار پیشرفت */
+.progress-card{
+  position:sticky; top:8px; z-index:5;
+  background:#ffffffed; backdrop-filter:blur(8px);
+  border:1px solid var(--line); border-radius:var(--radius);
+  padding:12px 16px; margin:18px 0; box-shadow:0 5px 20px #1723380a;
+}
+.progress-top{display:flex; justify-content:space-between; gap:12px; font-size:14px; font-weight:bold}
+.bar{height:8px; background:#e9edf3; border-radius:99px; overflow:hidden; margin-top:8px}
+.bar span{display:block; height:100%; width:0; background:var(--gold); transition:width .2s}
+/* بخش‌ها */
+.section{
+  background:white; border:1px solid var(--line); border-radius:var(--radius);
+  margin:16px 0; overflow:hidden;
+}
+.section-head{
+  padding:17px 20px; background:#fbfcfe; border-bottom:1px solid var(--line);
+  display:flex; align-items:center; gap:12px;
+}
+.num{
+  width:32px; height:32px; border-radius:10px; background:#f3ead9;
+  color:#80622c; display:grid; place-items:center; font-weight:bold; flex:none;
+}
+.section-head h2{font-size:17px; margin:0}
+.section-body{padding:18px 20px}
+.hint{font-size:14px; color:var(--muted); margin:0 0 14px}
+/* چک‌لیست‌ها و فیلدها – گرید ریسپانسیو */
+.checks{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:10px;
+}
+.check{
+  display:flex; align-items:flex-start; gap:10px;
+  padding:11px 12px; border:1px solid var(--line); border-radius:11px;
+  background:white; font-size:14px; cursor:pointer;
+}
+.check:hover{border-color:var(--gold)}
+.check input{width:18px; height:18px; margin-block-start:4px; accent-color:#9c7a3d; flex:none}
+.field-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
+  gap:14px;
+}
+.field{display:flex; flex-direction:column; gap:6px}
+.field.full{grid-column:1 / -1}
+label, .field-label{font-size:14px; font-weight:bold}
+.required{color:#b63b3b}
+input[type=text], input[type=email], input[type=tel], input[type=url], select, textarea{
+  width:100%; border:1px solid #d9e0e9; border-radius:10px;
+  padding:12px 14px; background:#fff; color:var(--ink);
+  font:inherit; font-size:16px; /* جلوگیری از زوم iOS */
+  outline:none;
+}
+textarea{min-height:100px; resize:vertical}
+input:focus, select:focus, textarea:focus{
+  border-color:#b6965a; box-shadow:0 0 0 3px #c8a96b22;
+}
+.options{display:flex; flex-wrap:wrap; gap:9px}
+.option{
+  display:flex; align-items:center; gap:7px;
+  border:1px solid var(--line); border-radius:10px;
+  padding:9px 12px; font-size:14px; cursor:pointer;
+}
+.option input{accent-color:#9c7a3d}
+.subhead{font-size:15px; margin:18px 0 9px; color:#34445c}
+/* دکمه‌ها */
+.actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:22px}
+.btn{
+  border:0; border-radius:11px; padding:13px 22px;
+  font:inherit; font-size:15px; font-weight:bold; cursor:pointer;
+  min-height:48px; /* حداقل اندازه تاچ */
+}
+.primary{background:var(--navy); color:white}
+.primary:hover{background:#263b5b}
+.secondary{background:#e9edf3; color:#34445c}
+.footnote{font-size:13px; color:var(--muted); margin-top:14px}
+.status{display:none; margin-top:15px; padding:12px; border-radius:10px; font-size:14px}
+.status.error{display:block; background:#fff1f0; color:#9e3029}
+.status.info{display:block; background:#edf7f2; color:#176b4d}
+.footer{text-align:center; color:#7a8799; font-size:13px; padding:20px}
+
+/* تنظیمات اختصاصی موبایل */
+@media (max-width: 650px){
+  .hero{padding-top:30px}
+  .hero h1{font-size:22px}
+  .section-head{padding:14px}
+  .section-body{padding:15px}
+  .progress-card{top:4px; padding:10px 14px}
+  .btn{flex:1; text-align:center}
+  .option{padding:10px 11px}
+}
 </style>
 </head>
 <body>
@@ -32,13 +157,20 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
  </div>
  <div class="progress-card"><div class="progress-top"><span>میزان تکمیل فرم</span><span id="progressText">۰٪</span></div><div class="bar"><span id="progressBar"></span></div></div>
 
- <form id="clientForm" action="https://formsubmit.co/alidhqn.work@gmail.com" method="POST">
-  <input type="hidden" name="_subject" value="پاسخ فرم نیازسنجی وب‌سایت از طرف کارفرما | زیوان">
-  <input type="hidden" name="_template" value="table">
-  <input type="hidden" name="_captcha" value="false">
-  <input type="hidden" name="_next" value="">
-  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+ <!-- فرم آپدیت شده با Web3Forms -->
+ <form id="clientForm" action="https://api.web3forms.com/submit" method="POST">
+  <!-- کلید دسترسی اختصاصی شما -->
+  <input type="hidden" name="access_key" value="c7f3b44f-cffd-48eb-ba2b-343bdf995202">
+  
+  <!-- موضوع ایمیل شما -->
+  <input type="hidden" name="subject" value="پاسخ فرم نیازسنجی وب‌سایت از طرف کارفرما | زیوان">
+  
+  <!-- برای جلوگیری از ربات‌ها (Honeypot) -->
+  <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+  
   <input type="hidden" name="چک‌لیست‌های تکمیل‌شده" id="checkSummary">
+
+  <!-- ===== بخش ۱ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۱</span><h2>اطلاعات تماس و مجموعه</h2></div>
    <div class="section-body">
@@ -55,6 +187,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۲ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۲</span><h2>شناخت کسب‌وکار و مشتریان</h2></div>
    <div class="section-body">
@@ -77,6 +210,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۳ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۳</span><h2>محصولات، برندها و کاتالوگ</h2></div>
    <div class="section-body">
@@ -102,6 +236,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۴ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۴</span><h2>نحوه استعلام قیمت و فروش</h2></div>
    <div class="section-body">
@@ -132,6 +267,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۵ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۵</span><h2>پیش‌فاکتور، پرداخت و ارسال</h2></div>
    <div class="section-body">
@@ -153,6 +289,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۶ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۶</span><h2>ارتباط با مشتری و مدیریت درخواست‌ها</h2></div>
    <div class="section-body">
@@ -173,6 +310,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۷ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۷</span><h2>امکانات و صفحات پیشنهادی سایت</h2></div>
    <div class="section-body">
@@ -215,6 +353,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۸ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۸</span><h2>اطلاعات و فایل‌هایی که مجموعه باید آماده کند</h2></div>
    <div class="section-body">
@@ -238,6 +377,7 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
    </div>
   </section>
 
+  <!-- ===== بخش ۹ ===== -->
   <section class="section">
    <div class="section-head"><span class="num">۹</span><h2>تصمیمات تکمیلی و توضیحات نهایی</h2></div>
    <div class="section-body">
@@ -268,20 +408,62 @@ main{padding:26px 0 60px}.intro{background:white;border:1px solid var(--line);bo
 <script>
 (function(){
  const form=document.getElementById('clientForm');
- const fields=[...form.querySelectorAll('input:not([type=hidden]):not([name="_honey"]),select,textarea')];
+ const fields=[...form.querySelectorAll('input:not([type=hidden]):not([name="botcheck"]),select,textarea')];
  const key='zivan_project_brief_v1';
  const status=document.getElementById('status');
- function save(){const data={};fields.forEach((el,i)=>{if(!el.name)return;if(el.type==='checkbox'||el.type==='radio'){data[i]=el.checked}else{data[i]=el.value}});try{localStorage.setItem(key,JSON.stringify(data))}catch(e){} updateProgress()}
- function restore(){try{const data=JSON.parse(localStorage.getItem(key)||'{}');fields.forEach((el,i)=>{if(data[i]===undefined)return;if(el.type==='checkbox'||el.type==='radio')el.checked=data[i];else el.value=data[i]})}catch(e){} updateProgress()}
- function updateProgress(){const relevant=fields.filter(el=>el.type!=='checkbox'&&el.type!=='radio');const filled=relevant.filter(el=>String(el.value||'').trim()).length;const checked=[...form.querySelectorAll('input[type=checkbox]:checked,input[type=radio]:checked')].length;const total=relevant.length+form.querySelectorAll('input[type=checkbox],input[type=radio]').length;const pct=Math.round((filled+checked)/Math.max(total,1)*100);document.getElementById('progressText').textContent=pct+'٪';document.getElementById('progressBar').style.width=pct+'%'}
+ 
+ function save(){
+   const data={};
+   fields.forEach((el,i)=>{
+     if(!el.name)return;
+     if(el.type==='checkbox'||el.type==='radio'){data[i]=el.checked}
+     else{data[i]=el.value}
+   });
+   try{localStorage.setItem(key,JSON.stringify(data))}catch(e){} 
+   updateProgress()
+ }
+ 
+ function restore(){
+   try{
+     const data=JSON.parse(localStorage.getItem(key)||'{}');
+     fields.forEach((el,i)=>{
+       if(data[i]===undefined)return;
+       if(el.type==='checkbox'||el.type==='radio')el.checked=data[i];
+       else el.value=data[i]
+     })
+   }catch(e){} 
+   updateProgress()
+ }
+ 
+ function updateProgress(){
+   const relevant=fields.filter(el=>el.type!=='checkbox'&&el.type!=='radio');
+   const filled=relevant.filter(el=>String(el.value||'').trim()).length;
+   const checked=[...form.querySelectorAll('input[type=checkbox]:checked,input[type=radio]:checked')].length;
+   const total=relevant.length+form.querySelectorAll('input[type=checkbox],input[type=radio]').length;
+   const pct=Math.round((filled+checked)/Math.max(total,1)*100);
+   document.getElementById('progressText').textContent=pct+'٪';
+   document.getElementById('progressBar').style.width=pct+'%'
+ }
+ 
  fields.forEach(el=>{el.addEventListener('input',save);el.addEventListener('change',save)});
  restore();
- document.getElementById('clearBtn').addEventListener('click',()=>{if(confirm('همه پاسخ‌های ذخیره‌شده در این مرورگر پاک شوند؟')){form.reset();localStorage.removeItem(key);updateProgress();status.className='status info';status.textContent='پاسخ‌های ذخیره‌شده پاک شدند.'}});
+ 
+ document.getElementById('clearBtn').addEventListener('click',()=>{
+   if(confirm('همه پاسخ‌های ذخیره‌شده در این مرورگر پاک شوند؟')){
+     form.reset();
+     localStorage.removeItem(key);
+     updateProgress();
+     status.className='status info';
+     status.textContent='پاسخ‌های ذخیره‌شده پاک شدند.'
+   }
+ });
+ 
  form.addEventListener('submit',e=>{
   if(!form.reportValidity()){e.preventDefault();return}
   const checked=[...form.querySelectorAll('input[type=checkbox]:checked')].map(x=>x.value);
   document.getElementById('checkSummary').value=checked.join('، ');
-  status.className='status info';status.textContent='در حال آماده‌سازی برای ارسال…';
+  status.className='status info';
+  status.textContent='در حال ارسال... لطفاً صبر کنید.';
   localStorage.removeItem(key);
  });
 })();
