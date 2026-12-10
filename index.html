@@ -18,7 +18,7 @@
 body{
   margin:0; background:var(--bg); color:var(--ink);
   font-family:'Vazirmatn', Tahoma, "Segoe UI", sans-serif;
-  font-size:16px; /* حداقل ۱۶px برای جلوگیری از زوم iOS */
+  font-size:16px;
   line-height:1.9;
 }
 /* هدر */
@@ -73,7 +73,7 @@ main{padding:26px 0 60px}
 .section-head h2{font-size:17px; margin:0}
 .section-body{padding:18px 20px}
 .hint{font-size:14px; color:var(--muted); margin:0 0 14px}
-/* چک‌لیست‌ها و فیلدها – گرید ریسپانسیو */
+/* چک‌لیست‌ها و فیلدها */
 .checks{
   display:grid;
   grid-template-columns:repeat(auto-fit, minmax(260px, 1fr));
@@ -98,8 +98,7 @@ label, .field-label{font-size:14px; font-weight:bold}
 input[type=text], input[type=email], input[type=tel], input[type=url], select, textarea{
   width:100%; border:1px solid #d9e0e9; border-radius:10px;
   padding:12px 14px; background:#fff; color:var(--ink);
-  font:inherit; font-size:16px; /* جلوگیری از زوم iOS */
-  outline:none;
+  font:inherit; font-size:16px; outline:none;
 }
 textarea{min-height:100px; resize:vertical}
 input:focus, select:focus, textarea:focus{
@@ -118,7 +117,7 @@ input:focus, select:focus, textarea:focus{
 .btn{
   border:0; border-radius:11px; padding:13px 22px;
   font:inherit; font-size:15px; font-weight:bold; cursor:pointer;
-  min-height:48px; /* حداقل اندازه تاچ */
+  min-height:48px;
 }
 .primary{background:var(--navy); color:white}
 .primary:hover{background:#263b5b}
@@ -129,7 +128,6 @@ input:focus, select:focus, textarea:focus{
 .status.info{display:block; background:#edf7f2; color:#176b4d}
 .footer{text-align:center; color:#7a8799; font-size:13px; padding:20px}
 
-/* تنظیمات اختصاصی موبایل */
 @media (max-width: 650px){
   .hero{padding-top:30px}
   .hero h1{font-size:22px}
@@ -157,17 +155,11 @@ input:focus, select:focus, textarea:focus{
  </div>
  <div class="progress-card"><div class="progress-top"><span>میزان تکمیل فرم</span><span id="progressText">۰٪</span></div><div class="bar"><span id="progressBar"></span></div></div>
 
- <!-- فرم آپدیت شده با Web3Forms -->
+ <!-- ✅ فرم متصل به Web3Forms با کلید اختصاصی شما -->
  <form id="clientForm" action="https://api.web3forms.com/submit" method="POST">
-  <!-- کلید دسترسی اختصاصی شما -->
   <input type="hidden" name="access_key" value="c7f3b44f-cffd-48eb-ba2b-343bdf995202">
-  
-  <!-- موضوع ایمیل شما -->
   <input type="hidden" name="subject" value="پاسخ فرم نیازسنجی وب‌سایت از طرف کارفرما | زیوان">
-  
-  <!-- برای جلوگیری از ربات‌ها (Honeypot) -->
   <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-  
   <input type="hidden" name="چک‌لیست‌های تکمیل‌شده" id="checkSummary">
 
   <!-- ===== بخش ۱ ===== -->
